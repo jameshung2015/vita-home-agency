@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README-zh.md)
+
 # 🏡 Vita Home Agency: Transform Your Smart Home into an Agent Center
 
 > **From "Control Center" to "Agent Center"** - Traditional smart homes focus on device control. Vita Home Agency shifts the paradigm to task accomplishment and family management through specialized AI agents.
